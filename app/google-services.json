@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "691229259598",
+    "project_id": "iniciosesionrestaurante",
+    "storage_bucket": "iniciosesionrestaurante.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:691229259598:android:dca25033a8073e374ed01f",
+        "android_client_info": {
+          "package_name": "com.example.reservarestauranteapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "691229259598-8csj310kfn2s1phqunglksaj0fep6pr8.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.reservarestauranteapp",
+            "certificate_hash": "d7b8bfc143e153e180763d7aac5acaa887f3770f"
+          }
+        },
+        {
+          "client_id": "691229259598-be7pvh5ha04sf2ce9egfftjounhfuo13.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA8_dTboTM8BozjM4FfUdsC_P7uQeNZHwo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "691229259598-be7pvh5ha04sf2ce9egfftjounhfuo13.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

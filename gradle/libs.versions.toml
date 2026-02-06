@@ -1,0 +1,35 @@
+[versions]
+# libs.versions.toml - CÓDIGO CORREGIDO
+
+agp = "8.2.2"
+kotlin = "2.0.21"  #funciona(2.0.21) entre comillas me daba error con la clase compiler
+
+# --- CORRECCIONES CLAVE DE ANDROIDX PARA AGP 8.2.2 ---
+coreKtx = "1.12.0"       # Antes: 1.17.0 (Conflicto)
+junit = "4.13.2"
+junitVersion = "1.1.5"   # Antes: 1.3.0 (Conflicto)
+espressoCore = "3.5.1"   # Antes: 3.7.0 (Conflicto)
+appcompat = "1.6.1"      # Antes: 1.7.1 (Conflicto)
+material = "1.9.0"       # Antes: 1.13.0 (Conflicto)
+activity = "1.8.2"       # Antes: 1.12.0 (Conflicto)
+constraintlayout = "2.1.4" # Antes: 2.2.1 (Conflicto)
+googleGmsGoogleServices = "4.4.0"
+firebaseAuth = "24.0.1"
+
+[libraries]
+androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
+junit = { group = "junit", name = "junit", version.ref = "junit" }
+androidx-junit = { group = "androidx.test.ext", name = "junit", version.ref = "junitVersion" }
+androidx-espresso-core = { group = "androidx.test.espresso", name = "espresso-core", version.ref = "espressoCore" }
+androidx-appcompat = { group = "androidx.appcompat", name = "appcompat", version.ref = "appcompat" }
+material = { group = "com.google.android.material", name = "material", version.ref = "material" }
+androidx-activity = { group = "androidx.activity", name = "activity", version.ref = "activity" }
+androidx-constraintlayout = { group = "androidx.constraintlayout", name = "constraintlayout", version.ref = "constraintlayout" }
+firebase-auth = { group = "com.google.firebase", name = "firebase-auth", version.ref = "firebaseAuth" }
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "agp" }
+kotlin-android = { id = "org.jetbrains.kotlin.android", version.ref = "kotlin" }
+google-gms-google-services = { id = "com.google.gms.google-services", version.ref = "googleGmsGoogleServices" }
+compose-compiler = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }
+

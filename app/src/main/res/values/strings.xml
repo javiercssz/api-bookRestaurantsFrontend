@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">ReservaRestauranteApp</string>
+    <string name="registrarse">Registrarse</string>
+    <string name="iniciar_sesi_n">Iniciar Sesión</string>
+    <string name="correo_electr_nico">Correo Electrónico</string>
+    <string name="contrase_a">Contraseña</string>
+    <string name="default_web_client_id">691229259598-be7pvh5ha04sf2ce9egfftjounhfuo13.apps.googleusercontent.com</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+</resources>
